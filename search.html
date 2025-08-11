@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상품 검색</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>상품 검색</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="검색어 입력" />
+            <select id="typeSelect">
+                <option value="">전체</option>
+                <option value="ELECTRONICS">전자제품</option>
+                <option value="HOUSEWARE">생활용품</option>
+                <option value="FOOD">식품</option>
+                </select>
+            <button class="primary-button" onclick="searchItems(0)">검색</button>
+        </div>
+        <div id="results"></div>
+        <div id="pagination"></div>
+    </div>
+    <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>

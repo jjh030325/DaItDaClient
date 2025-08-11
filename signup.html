@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>회원가입</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>회원가입</h1>
+    <form id="signupForm">
+      <input type="text" id="username" placeholder="아이디(이메일)" required />
+      <input type="text" id="nickname" placeholder="닉네임" required />
+      <input type="password" id="password" placeholder="비밀번호" required />
+      <input type="password" id="passwordConfirm" placeholder="비밀번호 확인" required />
+      <button type="submit">가입하기</button>
+    </form>
+    <div id="message"></div>
+  </div>
+  <script type="module" src="assets/js/signup.js"></script>
+</body>
+</html>
