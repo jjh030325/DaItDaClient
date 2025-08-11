@@ -1,0 +1,192 @@
+/* --- 전역 스타일 & 폰트 --- */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 콘텐츠를 상단에 정렬 */
+    min-height: 100vh;
+}
+
+/* --- 공통 컨테이너 및 제목 --- */
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1 {
+    color: #1c1e21;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* --- 폼 요소 (입력창, 선택창) --- */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: 'Noto Sans KR', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+
+/* --- 버튼 공통 스타일 --- */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Noto Sans KR', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button.primary-button {
+    background-color: #007bff;
+    color: white;
+}
+
+button.primary-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+}
+
+button:disabled {
+    background-color: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* --- 검색 페이지 (`search.html`) --- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-box input[type="text"] { flex: 3; }
+.search-box select { flex: 1.5; }
+.search-box button { flex: 1; }
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* 반응형 그리드 */
+    gap: 20px;
+    text-align: left;
+}
+
+.item {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.item h3 { margin-top: 0; }
+.item .price { font-weight: bold; color: #dc3545; }
+.item .date-info { color: #6c757d; font-size: 12px; margin-top: 10px; }
+
+
+/* --- 구매 내역 페이지 (`history.html`) --- */
+.history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+/* .item 스타일을 재사용합니다. */
+
+
+/* --- 결제 페이지 (`payment.html`) --- */
+.info-group, .purchase-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+.info-group p { margin: 0; }
+.total-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+.total-section h3 { margin: 0; color: #dc3545; }
+
+
+/* --- 페이지네이션 (`#pagination`) --- */
+#pagination {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#pagination button {
+    background-color: #fff;
+    color: #007bff;
+    border: 1px solid #dee2e6;
+    padding: 8px 14px;
+}
+
+#pagination button:hover {
+    background-color: #e9ecef;
+}
+
+#pagination button:disabled {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+
+/* --- 메인 페이지 (`index.html`) --- */
+#nav-menu ul { list-style-type: none; padding: 0; display: flex; flex-direction: column; gap: 15px; }
+#nav-menu a { display: block; padding: 15px 0; border-radius: 8px; text-decoration: none; font-size: 16px; font-weight: 500; background-color: #f8f9fa; color: #495057; border: 1px solid #dee2e6; transition: all 0.2s ease; }
+#nav-menu a:hover { background-color: #007bff; color: white; border-color: #007bff; transform: scale(1.02); }
+#menu-after-login { display: flex; align-items: center; justify-content: center; gap: 15px; }
+#welcome-message { font-size: 16px; font-weight: 500; }
+#logout-button { background-color: #6c757d; color: white; padding: 10px 20px; }
+#logout-button:hover { background-color: #5a6268; }
+
+/* --- 기타 --- */
+hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+#message { margin-top: 15px; color: #dc3545; font-weight: 500; min-height: 1.2em; }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상 결제</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>결제하기</h1>
+
+        <div class="payment-container">
+            <h2>상품 정보</h2>
+            <div class="info-group">
+                <p><strong>상품명:</strong></p>
+                <p id="item-name">로딩 중...</p>
+            </div>
+            <div class="info-group">
+                <p><strong>개당 가격:</strong></p>
+                <p id="item-price">로딩 중...</p>
+            </div>
+            
+            <hr>
+
+            <h2>결제 정보</h2>
+            <div class="info-group">
+                <p><strong>내 보유 잔액:</strong></p>
+                <p id="user-balance">로딩 중...</p>
+            </div>
+            
+            <div class="purchase-form">
+                <label for="quantity">수량:</label>
+                <input type="number" id="quantity" value="1" min="1" style="width: 60px; text-align: right;">
+            </div>
+
+            <hr>
+
+            <div class="total-section">
+                <h3>총 결제 금액:</h3>
+                <h3 id="total-price">0원</h3>
+            </div>
+            
+            <button id="purchase-button" class="primary-button">결제하기</button>
+        </div>
+
+        <div id="message"></div>
+    </div>
+    <script type="module" src="assets/js/payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메인 메뉴</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>기능 선택</h1>
+        <nav id="nav-menu">
+            <ul>
+                <li id="menu-before-login">
+                    <a href="login.html">로그인</a> | <a href="signup.html">회원가입</a>
+                </li>
+                <li id="menu-after-login" style="display: none;">
+                    <span id="welcome-message"></span>
+                    <button id="logout-button">로그아웃</button>
+                </li>
+                
+                <li id="menu-search" style="display: none;">
+                    <a href="search.html">상품 검색</a>
+                </li>
+                <li id="menu-history" style="display: none;">
+                    <a href="history.html">구매 내역</a>
+                </li>
+            </ul>
+        </nav>
+
+    </div> 
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
