@@ -157,8 +157,8 @@ async function searchItems(page = 0) {
 
     if (keyword) {
         // 검색어가 있을 경우: PathVariable 형식으로 주소 생성
-        // 예: /item/search/초코파이?page=0&type=FOOD
-        endpoint = `/item/search/${encodeURIComponent(keyword)}?page=${page}&type=${type}`;
+        // 예: /item/search/초코파이?type=FOOD&page=0
+        endpoint = `/item/search/${encodeURIComponent(keyword)}?type=${type}&page=${page}`;
     } else {
         // 검색어가 없을 경우: PathVariable을 채울 수 없으므로,
         // 전체 목록을 가져오는 다른 API를 호출하거나, 사용자에게 검색어 입력을 요청해야 합니다.
